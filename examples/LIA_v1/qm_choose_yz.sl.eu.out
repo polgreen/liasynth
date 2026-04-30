@@ -1,0 +1,4 @@
+(define-fun qm-choose ((x Int) (y Int) (z Int)) Int
+     (ite (< 0 x) z y))
+0.09user 0.03system 0:00.12elapsed 100%CPU (0avgtext+0avgdata 92076maxresident)k
+0inputs+8outputs (0major+25560minor)pagefaults 0swaps

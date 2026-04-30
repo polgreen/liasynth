@@ -1,0 +1,4 @@
+(define-fun constant ((x Int)) Int
+     0)
+0.07user 0.03system 0:00.10elapsed 100%CPU (0avgtext+0avgdata 54952maxresident)k
+0inputs+8outputs (0major+16431minor)pagefaults 0swaps

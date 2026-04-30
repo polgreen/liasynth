@@ -1,0 +1,4 @@
+(define-fun qm-foo ((x Int) (y Int)) Int
+     (ite (< y x) x y))
+0.09user 0.03system 0:00.12elapsed 100%CPU (0avgtext+0avgdata 92388maxresident)k
+0inputs+8outputs (0major+25578minor)pagefaults 0swaps

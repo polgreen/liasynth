@@ -1,0 +1,4 @@
+(define-fun eq1 ((x Int) (y Int) (z Int)) Int
+     (+ y x))
+0.11user 0.02system 0:00.14elapsed 100%CPU (0avgtext+0avgdata 74476maxresident)k
+0inputs+8outputs (0major+21141minor)pagefaults 0swaps

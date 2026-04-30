@@ -1,0 +1,4 @@
+(define-fun rankingFunction!0 ((arg0 Int) (arg1 Int) (arg2 Int)) Int
+     arg0)
+0.09user 0.03system 0:00.12elapsed 100%CPU (0avgtext+0avgdata 55280maxresident)k
+0inputs+8outputs (0major+16464minor)pagefaults 0swaps

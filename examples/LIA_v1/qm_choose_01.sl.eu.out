@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/home/elizabeth/eusolver/src/enumerators/enumerators.py", line 325, in generate
+    ret = self.factory.get_from(self.placeholder, self.size, self.generated)
+  File "/home/elizabeth/eusolver/src/enumerators/enumerators.py", line 440, in get_from
+    next_expr = next(self.base_generators[(placeholder, size)])
+StopIteration
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 441, in <module>
+    test_make_solver(benchmark_files)
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 416, in test_make_solver
+    make_solver(file_sexp)
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 375, in make_solver
+    final_solutions = solver(*solver_args)
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 258, in std_unification_solver
+    solution = next(solutions)
+  File "/home/elizabeth/eusolver/src/core/solvers.py", line 102, in solve
+    unification = next(unifier_state)
+  File "/home/elizabeth/eusolver/src/unifiers/unifiers.py", line 143, in unify
+    self.pred_solver.generate_more_terms()
+  File "/home/elizabeth/eusolver/src/termsolvers/termsolvers.py", line 265, in generate_more_terms
+    return self._default_generate_more_terms(transform_term=None)
+  File "/home/elizabeth/eusolver/src/termsolvers/termsolvers.py", line 209, in _default_generate_more_terms
+    bunch = next(bunch_generator_state)
+  File "/home/elizabeth/eusolver/src/enumerators/enumerators.py", line 506, in generate
+    retval[current_index] = next(sub_generator_state)
+  File "/home/elizabeth/eusolver/src/enumerators/enumerators.py", line 254, in generate
+    yield from self.actual_generator.generate()
+RuntimeError: generator raised StopIteration
+Command exited with non-zero status 1
+0.12user 0.03system 0:00.15elapsed 100%CPU (0avgtext+0avgdata 74156maxresident)k
+0inputs+8outputs (0major+23283minor)pagefaults 0swaps

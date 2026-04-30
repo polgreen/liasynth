@@ -1,0 +1,4 @@
+(define-fun eq1 ((x Int) (y Int) (z Int)) Int
+     (ite (and (and (and (and (or (or (>= (+ y x) 1) (= y z)) (not (>= (+ z y) 1))) (or (or (or (>= (+ z x) 1) (not (>= (+ z x) 1))) (= y z)) (not (>= (+ z y) 1)))) (or (or (= y x) (not (>= (+ z x) 1))) (not (>= (+ y x) 1)))) (or (or (or (= y x) (not (>= (+ z x) 1))) (>= (+ z y) 1)) (not (>= (+ z y) 1)))) (or (or (or (= y x) (not (>= (+ z x) 1))) (= y z)) (not (>= (+ z y) 1)))) (+ y 1) (ite (and (and (and (and (and (and (>= (+ y x) 1) (>= (+ y x) 1)) (>= (+ z x) 1)) (>= (+ z x) 1)) (>= (+ z x) 1)) (>= (+ z x) 1)) (>= (+ z x) 1)) (+ x 1) (+ z 1))))
+0.42user 0.03system 0:00.46elapsed 99%CPU (0avgtext+0avgdata 75432maxresident)k
+0inputs+8outputs (0major+21396minor)pagefaults 0swaps

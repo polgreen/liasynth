@@ -1,0 +1,4 @@
+(define-fun max4 ((x Int) (y Int) (z Int) (w Int)) Int
+     (ite (and (and (>= x y) (>= x z)) (>= x w)) x (ite (and (and (>= y x) (>= y z)) (>= y w)) y (ite (and (and (>= z x) (>= z y)) (>= z w)) z w))))
+0.14user 0.03system 0:00.17elapsed 100%CPU (0avgtext+0avgdata 74788maxresident)k
+0inputs+8outputs (0major+21195minor)pagefaults 0swaps

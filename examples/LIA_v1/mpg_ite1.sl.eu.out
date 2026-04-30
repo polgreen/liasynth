@@ -1,0 +1,4 @@
+(define-fun eq1 ((x Int) (y Int) (z Int)) Int
+     (ite (and (not (>= (+ y x) 1)) (not (>= (+ y x) 1))) (+ z 1) (ite (and (and (and (>= (+ y x) 1) (>= (+ z x) 1)) (>= (+ z x) 1)) (>= (+ z x) 1)) (+ x 1) (+ y 1))))
+0.18user 0.02system 0:00.21elapsed 99%CPU (0avgtext+0avgdata 74944maxresident)k
+0inputs+8outputs (0major+21236minor)pagefaults 0swaps

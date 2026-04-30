@@ -1,0 +1,2005 @@
+Traceback (most recent call last):
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 441, in <module>
+    test_make_solver(benchmark_files)
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 411, in test_make_solver
+    file_sexp = parser.sexpFromFile(benchmark_file)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 31, in sexpFromFile
+    bmExpr = sexpParser.parseString(bm, parseAll=True).asList()[0]
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1943, in parseString
+    loc, tokens = self._parse(instring, 0)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4707, in parseImpl
+    loc, tmptokens = self_expr_parse(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4781, in parseImpl
+    return super(ZeroOrMore, self).parseImpl(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4697, in parseImpl
+    loc, tokens = self_expr_parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4069, in parseImpl
+    loc, exprtokens = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4462, in parseImpl
+    return self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4052, in parseImpl
+    loc, resultlist = self.exprs[0]._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4849, in parseImpl
+    loc, tokens = self.expr._parse(instring, loc, doActions, callPreParse=False)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1683, in _parseNoCache
+    loc, tokens = self.parseImpl(instring, preloc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 4254, in parseImpl
+    ret = e._parse(instring, loc, doActions)
+  File "/usr/lib/python3/dist-packages/pyparsing.py", line 1677, in _parseNoCache
+    preloc = self.preParse(instring, loc)
+RecursionError: maximum recursion depth exceeded
+Command exited with non-zero status 1
+0.40user 0.03system 0:00.44elapsed 99%CPU (0avgtext+0avgdata 37964maxresident)k
+0inputs+280outputs (0major+12962minor)pagefaults 0swaps

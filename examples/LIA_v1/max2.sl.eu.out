@@ -1,0 +1,4 @@
+(define-fun max2 ((x Int) (y Int)) Int
+     (ite (>= x y) x y))
+0.09user 0.03system 0:00.12elapsed 100%CPU (0avgtext+0avgdata 74468maxresident)k
+0inputs+8outputs (0major+21100minor)pagefaults 0swaps
