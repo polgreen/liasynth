@@ -1,0 +1,59 @@
+Traceback (most recent call last):
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 441, in <module>
+    test_make_solver(benchmark_files)
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 416, in test_make_solver
+    make_solver(file_sexp)
+  File "/home/elizabeth/eusolver/src/benchmarks.py", line 324, in make_solver
+    benchmark_tuple = parser.extract_benchmark(file_sexp)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 409, in extract_benchmark
+    constraints = process_constraints(constraints_data, syn_ctx, forall_vars_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 281, in process_constraints
+    constraint = sexp_to_expr(constraint_data, syn_ctx, forall_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in sexp_to_expr
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in <listcomp>
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in sexp_to_expr
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in <listcomp>
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 136, in sexp_to_expr
+    func, children = sexp_to_let(sexp, syn_ctx, sexp_to_expr, exprs.get_expression_type, arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 114, in sexp_to_let
+    in_expr = child_processing_func(in_data, syn_ctx, new_arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 136, in sexp_to_expr
+    func, children = sexp_to_let(sexp, syn_ctx, sexp_to_expr, exprs.get_expression_type, arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 114, in sexp_to_let
+    in_expr = child_processing_func(in_data, syn_ctx, new_arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 136, in sexp_to_expr
+    func, children = sexp_to_let(sexp, syn_ctx, sexp_to_expr, exprs.get_expression_type, arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 114, in sexp_to_let
+    in_expr = child_processing_func(in_data, syn_ctx, new_arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 136, in sexp_to_expr
+    func, children = sexp_to_let(sexp, syn_ctx, sexp_to_expr, exprs.get_expression_type, arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 114, in sexp_to_let
+    in_expr = child_processing_func(in_data, syn_ctx, new_arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in sexp_to_expr
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in <listcomp>
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in sexp_to_expr
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 134, in <listcomp>
+    children = [ sexp_to_expr(child, syn_ctx, arg_var_map) for child in sexp[1:] ]
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 136, in sexp_to_expr
+    func, children = sexp_to_let(sexp, syn_ctx, sexp_to_expr, exprs.get_expression_type, arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 107, in sexp_to_let
+    expr = child_processing_func(binding_data[2], syn_ctx, arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 136, in sexp_to_expr
+    func, children = sexp_to_let(sexp, syn_ctx, sexp_to_expr, exprs.get_expression_type, arg_var_map)
+  File "/home/elizabeth/eusolver/src/parsers/parser.py", line 102, in sexp_to_let
+    binding_var = syn_ctx.make_variable_expr(var_type, var_name)
+  File "/home/elizabeth/eusolver/src/core/synthesis_context.py", line 94, in make_variable_expr
+    var_info = self.make_variable(var_type, var_name, var_eval_offset)
+  File "/home/elizabeth/eusolver/src/core/synthesis_context.py", line 73, in make_variable
+    'been created with type %s') % (var_name, str(existing.var_type)))
+AttributeError: 'VariableInfo' object has no attribute 'var_type'
+Command exited with non-zero status 1
+0.28user 0.02system 0:00.30elapsed 100%CPU (0avgtext+0avgdata 37580maxresident)k
+0inputs+16outputs (0major+12866minor)pagefaults 0swaps
